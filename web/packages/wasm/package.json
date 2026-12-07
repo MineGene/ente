@@ -20,7 +20,7 @@
     "devDependencies": {
         "ente-build-config": "*",
         "vite-plugin-wasm": "^3.2.4",
-        "vitest": "^3.2.4",
+        "vitest": "^4.1.11",
         "wasm-pack": "^0.13.1"
     }
 }

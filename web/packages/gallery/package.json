@@ -7,7 +7,7 @@
         "bs58": "^6.0.0",
         "ente-base": "*",
         "ente-utils": "*",
-        "exifreader": "^4.32.0",
+        "exifreader": "^4.41.1",
         "hls-video-element": "^1.5.8",
         "leaflet": "^1.9.4",
         "leaflet-defaulticon-compatibility": "^0.1.2",
